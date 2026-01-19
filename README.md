@@ -1,3 +1,3 @@
 # LisianthusNodeCount
 
-"🚧 Under Construction" (建設中/工事中)
+"🚧 Under Construction" (構築中)
